@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this list, please cite it as below."
 type: dataset
 title: "Awesome AI Search Visibility"
-abstract: "A curated list of official documentation, research, data, and tools for AI search visibility: answer engine optimization (AEO), generative engine optimization (GEO), AI SEO, and technical SEO."
+abstract: "A curated list for AI search visibility: official engine documentation, AI crawlers, standards, research, data, tools, agent skills, and MCP servers for answer engine optimization (AEO), generative engine optimization (GEO), AI SEO, and SEO."
 authors:
   - name: "GetRecited"
     website: "https://getrecited.com"

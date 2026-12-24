@@ -34,9 +34,9 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      # Several listed sites answer automated requests with 403 or 429 while working in a browser.
+      # Several listed sites answer automated requests with 403 or 429 while working in a browser; WhatsApp answers 400.
       - uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
-          args: --no-progress --max-retries 3 --timeout 30 --accept 200..=299,403,429 README.md contributing.md
+          args: --no-progress --max-retries 3 --timeout 30 --accept 200..=299,403,429 --exclude faq.whatsapp.com README.md contributing.md
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
