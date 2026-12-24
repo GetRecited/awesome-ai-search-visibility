@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this list, please cite it as below."
+type: dataset
+title: "Awesome AI Search Visibility"
+abstract: "A curated list of official documentation, research, data, and tools for AI search visibility: answer engine optimization (AEO), generative engine optimization (GEO), AI SEO, and technical SEO."
+authors:
+  - name: "GetRecited"
+    website: "https://getrecited.com"
+url: "https://github.com/GetRecited/awesome-ai-search-visibility"
+repository-code: "https://github.com/GetRecited/awesome-ai-search-visibility"
+license: CC0-1.0
+date-released: "2026-12-25"
+keywords:
+  - AI search visibility
+  - answer engine optimization
+  - generative engine optimization
+  - AI SEO
+  - search engine optimization
