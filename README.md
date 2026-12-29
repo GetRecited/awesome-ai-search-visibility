@@ -458,6 +458,7 @@ Vendors ran most of these studies, so check the method and date before you quote
 - [AI Citation Drift](https://www.sistrix.com/blog/ai-citation-drift-how-stable-are-sources-in-ai-search-results/) - SISTRIX followed 82,619 prompts for 17 weeks and found 56% of AI Mode sources and 74% of ChatGPT sources changed weekly.
 - [API Results vs Scraped AI Answers](https://surfer.ai/blog/llm-scraped-ai-answers-vs-api-results/) - Surfer's 1,000-prompt comparison, with 30% overlap at best between API and interface results.
 - [How ChatGPT Does Query Fan-Out](https://ahrefs.com/blog/query-fan-out-chatgpt/) - Analysis of 15 million searches that ChatGPT ran to answer prompts.
+- [Does ChatGPT Recommend the Same Businesses Every Time?](https://tokino.ai/study/who-chatgpt-keeps-naming) - Tokino's December 2026 count of 1,050 ChatGPT answers about local businesses in 10 US cities, where, of businesses named once in the first 10 answers, 21 of 81 storefronts and 31 of 110 contractors came back in five later ones.
 
 ### Technical Tests
 
