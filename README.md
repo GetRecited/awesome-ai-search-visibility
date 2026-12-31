@@ -578,6 +578,7 @@ Quote-only products.
 - [Free AI Visibility Audit](https://getrecited.com/audit) - PDF report on whether AI assistants name a brand, what they say, and what to fix first. Published by the maintainer.
 - [AI Crawler Checker](https://www.365i.co.uk/tools/ai-bot-checker/) - Tests 14 AI bots against robots.txt and with live requests, which exposes blocks set by hosts and firewalls.
 - [CrawlerCheck](https://crawlercheck.com/) - Reports which search and AI crawlers a URL allows by reading robots.txt, robots meta tags, and X-Robots-Tag headers.
+- [Staila AI Crawler Checker](https://staila.app/ai-crawler-checker) - Reads robots.txt, noindex tags, and llms.txt for eight AI agents and requests the home page with each bot's user agent to show firewall blocks.
 - [AI Crawlability Checker](https://llmrefs.com/tools/ai-crawl-checker) - Fetches a page as GPTBot without running JavaScript and shows the text that remains.
 - [Is Your Site Agent-Ready?](https://isitagentready.com/) - Free scan for robots.txt AI rules, Markdown responses, MCP, and commerce protocols.
 - [IsAgentReady](https://isagentready.com/en/) - Scores how well agents can find, read, and act on a site, then ranks the fixes.
